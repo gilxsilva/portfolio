@@ -28,6 +28,8 @@ export interface Project {
   /** Path under /public, e.g. "/projects/kyro.png". */
   image?: string;
   liveUrl?: string;
+  /** A demo video, e.g. on YouTube. */
+  demoUrl?: string;
   githubUrl?: string;
 }
 
@@ -140,6 +142,7 @@ export const siteData = {
       problem: "Every quarter, students moving out leave behind furniture, mini-fridges, and textbooks that incoming students need. That trade happens in scattered group chats, where posts get buried and pickup details get lost.",
       built: "As build lead, designed the Supabase schema and row-level security policies, then built sign-in and guest browsing, listings, saved collections, payment preferences, sharing, and pickup spots on a campus map. Also built the shared design system and the accessibility support: screen reader labels, Reduce Motion, and readable contrast.",
       outcome: "A working iOS and Android app: students list an item, buyers make offers that expire after **48 hours**, and both meet at a public pickup spot on campus. Selli never handles money. Covered by **135** unit tests and end-to-end Maestro flows.",
+      demoUrl: "https://www.youtube.com/watch?v=JGy0hN1iVoY",
       githubUrl: "https://github.com/gilxsilva/selli",
     },
     {

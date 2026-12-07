@@ -84,11 +84,16 @@ export function SideB() {
                         ))}
                       </ul>
                     )}
-                    {(project.liveUrl || project.githubUrl) && (
+                    {(project.liveUrl || project.demoUrl || project.githubUrl) && (
                       <p className="mt-5 flex gap-5">
                         {project.liveUrl && (
                           <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className={linkCls}>
                             Live ↗
+                          </a>
+                        )}
+                        {project.demoUrl && (
+                          <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                            Demo ↗
                           </a>
                         )}
                         {project.githubUrl && (
