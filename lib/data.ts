@@ -160,6 +160,20 @@ export const siteData = {
       githubUrl: "https://github.com/gilxsilva/gem-cs278",
     },
     {
+      id: "chrona",
+      title: "Chrona",
+      tag: "Hackathon · AI Productivity",
+      year: "2025",
+      context: "HackHarvard 2025",
+      team: "Team of 3",
+      stack: ["Next.js", "React", "Tailwind CSS", "Gemini", "Google Calendar API", "Canvas API"],
+      color: "#1E2A4A",
+      problem: "Every term starts the same way: a stack of syllabi, deadlines scattered across Canvas, and a calendar you have to fill in by hand.",
+      built: "Built the syllabus-to-calendar pipeline: upload a PDF, DOCX, or text syllabus and Gemini extracts every class, exam, and deadline, then Chrona creates a separate Google Calendar for each course with the right time zone and reminders. Also built the modular dashboard: draggable widgets for courses, grades, assignments, and today's schedule that snap to a grid and arrange themselves.",
+      outcome: "A working app built in **one weekend**: sign in with Google, upload your syllabi, and see every course, deadline, and grade on one dashboard, with an AI assistant you can ask about your schedule, assignments, and grades.",
+      githubUrl: "https://github.com/gilxsilva/hackharvard-2025",
+    },
+    {
       id: "maternal-health",
       title: "Maternal Health × VSee",
       tag: "Global Health · AI",
@@ -217,13 +231,6 @@ export const siteData = {
   ] as Project[],
 
   bonusTracks: [
-    {
-      title: "Chrona",
-      description: "All-in-one academic dashboard for students, built at HackHarvard.",
-      year: "2025",
-      context: "HackHarvard",
-      href: "https://github.com/gilxsilva/hackharvard-2025",
-    },
     {
       title: "Operation Lone Star Hub",
       description: "Advocacy site on the human rights impact of Texas' Operation Lone Star: research, visualizations, and a social media toolkit.",
